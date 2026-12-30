@@ -230,7 +230,7 @@ mod tests {
         ]);
         expected.set_style(*expected.area(), BASE_STYLE);
         expected.set_style(Rect::new(17, 0, 46, 1), WEEKDAY_STYLE);
-        expected.set_style(Rect::new(11, 2, 4, 1), YEAR_STYLE);
+        expected.set_style(Rect::new(10, 2, 5, 1), YEAR_STYLE);
         expected.set_style(Rect::new(17, 2, 4, 1), FULL_MOON_STYLE);
         expected.set_style(Rect::new(24, 2, 4, 1), FULL_MOON_STYLE);
         expected.set_style(Rect::new(31, 2, 4, 1), FULL_MOON_STYLE);
@@ -241,7 +241,7 @@ mod tests {
         expected.set_style(Rect::new(38, 6, 4, 1), NEW_MOON_STYLE);
         expected.set_style(Rect::new(45, 6, 4, 1), NEW_MOON_STYLE);
         expected.set_style(Rect::new(65, 6, 7, 1), MONTH_STYLE);
-        expected.set_style(Rect::new(11, 8, 4, 1), YEAR_STYLE);
+        expected.set_style(Rect::new(10, 8, 5, 1), YEAR_STYLE);
         expected.set_style(Rect::new(31, 10, 4, 1), FULL_MOON_STYLE);
         expected.set_style(Rect::new(38, 10, 4, 1), FULL_MOON_STYLE);
         expected.set_style(Rect::new(45, 10, 4, 1), FULL_MOON_STYLE);
@@ -298,14 +298,14 @@ mod tests {
         ]);
         expected.set_style(*expected.area(), BASE_STYLE);
         expected.set_style(Rect::new(17, 0, 46, 1), WEEKDAY_STYLE);
-        expected.set_style(Rect::new(11, 2, 4, 1), YEAR_STYLE);
+        expected.set_style(Rect::new(10, 2, 5, 1), YEAR_STYLE);
         expected.set_style(Rect::new(17, 2, 4, 1), FULL_MOON_STYLE);
         expected.set_style(Rect::new(24, 2, 4, 1), FULL_MOON_STYLE);
         expected.set_style(Rect::new(31, 2, 4, 1), FULL_MOON_STYLE);
         expected.set_style(Rect::new(65, 2, 8, 1), MONTH_STYLE);
         expected.set_style(Rect::new(17, 6, 3, 1), NEW_MOON_STYLE);
         expected.set_style(Rect::new(65, 6, 7, 1), MONTH_STYLE);
-        expected.set_style(Rect::new(11, 8, 4, 1), YEAR_STYLE);
+        expected.set_style(Rect::new(10, 8, 5, 1), YEAR_STYLE);
         expected.set_style(Rect::new(61, 14, 2, 1), NEW_MOON_STYLE);
         expected.set_style(Rect::new(65, 14, 8, 1), MONTH_STYLE);
         expected.set_style(Rect::new(45, 18, 4, 1), FULL_MOON_STYLE);
