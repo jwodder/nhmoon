@@ -22,7 +22,7 @@ const MAIN_WIDTH: u16 = 46;
 
 /// Number of columns on the left side of the calendar, used as the margin in
 /// which the year is written
-const LEFT_MARGIN: u16 = 6;
+const LEFT_MARGIN: u16 = 7;
 
 const LONGEST_MONTH_NAME_LEN: u16 = 9; // September
 
@@ -141,7 +141,7 @@ impl<'a> BufferCanvas<'a> {
         self.mvprint(
             week_no * WEEK_LINES + HEADER_LINES,
             0,
-            year.to_string(),
+            format!("{year:>5}"),
             Some(YEAR_STYLE),
         );
     }
